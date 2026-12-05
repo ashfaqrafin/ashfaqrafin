@@ -39,11 +39,11 @@ C++ &nbsp;·&nbsp; Rust &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; Prisma &nbsp;·
 <!--START_SECTION:waka-->
 
 ```txt
-Lua          36 mins               ███████████▓░░░░░░░░░░░░░   46.12 %
-QML          16 mins               █████░░░░░░░░░░░░░░░░░░░░   20.36 %
-Markdown     10 mins               ███▒░░░░░░░░░░░░░░░░░░░░░   12.91 %
-TypeScript   8 mins                ██▓░░░░░░░░░░░░░░░░░░░░░░   10.88 %
-Bash         3 mins                █▒░░░░░░░░░░░░░░░░░░░░░░░   05.04 %
+Markdown     4 hrs 37 mins         ███████████████░░░░░░░░░░   59.81 %
+TypeScript   1 hr 38 mins          █████▒░░░░░░░░░░░░░░░░░░░   21.32 %
+Lua          36 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   07.87 %
+JavaScript   15 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.28 %
+JSON         10 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.16 %
 ```
 
 <!--END_SECTION:waka-->
