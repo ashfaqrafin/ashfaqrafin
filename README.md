@@ -39,11 +39,11 @@ C++ &nbsp;·&nbsp; Rust &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; Prisma &nbsp;·
 <!--START_SECTION:waka-->
 
 ```txt
-Markdown       4 hrs 1 min           ███████░░░░░░░░░░░░░░░░░░   27.92 %
-TeX            2 hrs 45 mins         ████▓░░░░░░░░░░░░░░░░░░░░   19.05 %
-Other          2 hrs 19 mins         ████░░░░░░░░░░░░░░░░░░░░░   16.16 %
-TypeScript     1 hr 11 mins          ██░░░░░░░░░░░░░░░░░░░░░░░   08.30 %
-Python         46 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.39 %
+Markdown       3 hrs 48 mins         ██████▒░░░░░░░░░░░░░░░░░░   25.02 %
+TeX            2 hrs 53 mins         ████▓░░░░░░░░░░░░░░░░░░░░   18.99 %
+Other          2 hrs 24 mins         ████░░░░░░░░░░░░░░░░░░░░░   15.80 %
+Python         1 hr 16 mins          ██░░░░░░░░░░░░░░░░░░░░░░░   08.40 %
+TypeScript     1 hr 11 mins          ██░░░░░░░░░░░░░░░░░░░░░░░   07.86 %
 ```
 
 <!--END_SECTION:waka-->
