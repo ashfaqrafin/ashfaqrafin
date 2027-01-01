@@ -1,0 +1,53 @@
+name: Cluster
+
+# Runs the five-node cluster on the profile: visitors open an issue titled
+# "crash <node>" or "pick up <node>", and this applies it, redraws the picture
+# and closes the issue. See cluster/cluster.mjs.
+
+on:
+  issues:
+    types: [opened]
+  schedule:
+    # once a day, pick up anyone who has been down for 24 hours
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  step:
+    if: github.event_name != 'issues' || startsWith(github.event.issue.title, 'crash ') || startsWith(github.event.issue.title, 'pick up ')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    # One at a time. Every run handles all the open issues, so a run that gets
+    # replaced in the queue loses nothing.
+    concurrency:
+      group: cluster
+      cancel-in-progress: false
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BRANCH: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Apply, redraw and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch -q origin "$BRANCH"
+            git reset -q --hard "origin/$BRANCH"
+            gh issue list --state open --limit 200 --json number,title,author > "$RUNNER_TEMP/issues.json"
+            node cluster/cluster.mjs step "$RUNNER_TEMP/issues.json" "$RUNNER_TEMP/replies.json"
+            git add README.md img cluster
+            git diff --cached --quiet && exit 0
+            git commit -qm "cluster: $(jq -r '"term \(.term), \(.leader // "nobody") leads"' cluster/state.json)"
+            git push -q origin "HEAD:$BRANCH" && exit 0
+          done
+          exit 1
+      - name: Answer and close the issues
+        run: |
+          jq -c '.[]' "$RUNNER_TEMP/replies.json" | while read -r reply; do
+            gh issue close "$(jq -r .number <<< "$reply")" --comment "$(jq -r .text <<< "$reply")" < /dev/null
+          done

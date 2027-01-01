@@ -1,0 +1,29 @@
+{
+  "term": 1,
+  "leader": "tailor",
+  "nodes": {
+    "coder": {
+      "down": null
+    },
+    "economist": {
+      "down": null
+    },
+    "organiser": {
+      "down": null
+    },
+    "tailor": {
+      "down": null
+    },
+    "penguin": {
+      "down": null
+    }
+  },
+  "entry": 1,
+  "seen": 0,
+  "log": [
+    {
+      "term": 1,
+      "text": "the cluster started, the tailor was elected"
+    }
+  ]
+}
