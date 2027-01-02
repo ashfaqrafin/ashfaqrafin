@@ -83,11 +83,11 @@ I believe in collective ownership of the means of production, and of the codebas
 <!--START_SECTION:waka-->
 
 ```txt
-Other        13 hrs 23 mins        █████████░░░░░░░░░░░░░░░░   36.03 %
-Markdown     9 hrs 31 mins         ██████▒░░░░░░░░░░░░░░░░░░   25.60 %
-C++          9 hrs 18 mins         ██████▒░░░░░░░░░░░░░░░░░░   25.04 %
-Python       1 hr 57 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   05.26 %
-TeX          1 hr 44 mins          █░░░░░░░░░░░░░░░░░░░░░░░░   04.66 %
+Other        13 hrs 3 mins         ████████▓░░░░░░░░░░░░░░░░   34.91 %
+Markdown     9 hrs 8 mins          ██████░░░░░░░░░░░░░░░░░░░   24.45 %
+C++          8 hrs 39 mins         █████▓░░░░░░░░░░░░░░░░░░░   23.13 %
+TypeScript   2 hrs 13 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.97 %
+TeX          1 hr 34 mins          █░░░░░░░░░░░░░░░░░░░░░░░░   04.23 %
 ```
 
 <!--END_SECTION:waka-->
